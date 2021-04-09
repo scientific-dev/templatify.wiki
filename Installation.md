@@ -1,3 +1,28 @@
 # Installation guide
 
-Commaing soon...
+To install templatify you can manually select which os and arch you want from [Releases](https://github.com/Scientific-Guy/templatify/releases) or you can use curl.
+
+```sh
+> curl -# --location -o templatify.exe -O https://github.com/Scientific-Guy/templatify/releases/download/v1.0.0-beta/${templatify_asset_name}
+```
+
+> Here `templatify_asset_name` is your file name such as `templatfify-win32.exe`, `templatify-linux32` in the releases binary files section
+
+Or you can use the [install script](https://raw.githubusercontent.com/Scientific-Guy/templatify/master/install.sh)
+
+```sh
+> curl -fsSL https://raw.githubusercontent.com/Scientific-Guy/templatify/master/install.sh | sh
+```
+
+## Releases table
+
+| Name                                    | Description                                                                        |
+|-----------------------------------------|------------------------------------------------------------------------------------|
+| [templatify-linux-arm64](https://github.com/Scientific-Guy/templatify/releases/download/v1.0.0-beta/templatify-linux-arm64) | Templatify for linux with arch arm64 |
+| [templatify-linux32](https://github.com/Scientific-Guy/templatify/releases/download/v1.0.0-beta/templatify-linux32) | Templatify for linux 32 bit |
+| [templatify-linux64](https://github.com/Scientific-Guy/templatify/releases/download/v1.0.0-beta/templatify-linux64) | Templatify for linux 64 bit |
+| [templatify-macOS64](https://github.com/Scientific-Guy/templatify/releases/download/v1.0.0-beta/templatify-macOS64) | Templatify for darwin 64 bit |
+| [templatify-win32.exe](https://github.com/Scientific-Guy/templatify/releases/download/v1.0.0-beta/templatify-win32.exe) | Templatify for windows 32 bit |
+| [templatify-win32.rar](https://github.com/Scientific-Guy/templatify/releases/download/v1.0.0-beta/templatify-win32.rar) | Templatify for windows 32 bit in rar |
+| [templatify-win64.exe](https://github.com/Scientific-Guy/templatify/releases/download/v1.0.0-beta/templatify-win64.exe) | Templatify for windows 64 bit |
+| [templatify-win64.rar](https://github.com/Scientific-Guy/templatify/releases/download/v1.0.0-beta/templatify-win64.rar) | Templatify for windows 64 bit in rar |
