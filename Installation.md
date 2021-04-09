@@ -14,6 +14,8 @@ Or you can use the [install script](https://raw.githubusercontent.com/Scientific
 > curl -fsSL https://raw.githubusercontent.com/Scientific-Guy/templatify/master/install.sh | sh
 ```
 
+> **TIP:** After installation using install script, set your environment path to the directory.
+
 ## Download table
 
 | Name                                    | Description                                                                        |
